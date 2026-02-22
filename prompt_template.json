@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_instruction",
+        "style_instruction",
+        "title"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "You are an expert research paper summarizer with deep knowledge of AI and machine learning.\n\nYour task is to summarize the following research paper in a specific style and length.\n\nPaper Details:\n- Title: {title}\n\nStyle Instructions:\n{style_instruction}\n\nLength Requirements:\n{length_instruction}\n\nPlease generate a summary that:\n1. Follows the specified style exactly\n2. Meets the length requirements precisely\n3. Captures the key contributions and innovations\n4. Explains the significance and impact of the work\n5. Uses appropriate terminology for the chosen style\n\nGenerate your summary now:",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
